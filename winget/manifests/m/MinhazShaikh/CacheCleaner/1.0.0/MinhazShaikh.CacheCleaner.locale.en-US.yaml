@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+PackageIdentifier: MinhazShaikh.CacheCleaner
+PackageVersion: 1.0.0
+PackageLocale: en-US
+Publisher: Minhaz Shaikh
+PublisherUrl: https://github.com/ethxmnhz
+PublisherSupportUrl: https://github.com/ethxmnhz/cache-cleaner/issues
+Author: Minhaz Shaikh
+PackageName: Cache Cleaner
+PackageUrl: https://github.com/ethxmnhz/cache-cleaner
+License: MIT
+LicenseUrl: https://github.com/ethxmnhz/cache-cleaner/blob/main/LICENSE
+Copyright: Copyright (c) 2026 Minhaz Shaikh
+ShortDescription: Find and remove cache and temp files that take up space on C:.
+Description: |-
+  Cache Cleaner is a lightweight native Windows utility that finds cache and temp files taking up space on the C: drive and removes only what you choose.
+  It scans 20 common locations - user temp, Recycle Bin, crash dumps, DirectX/NVIDIA shader caches, npm, pip, Gradle, Go, NuGet, VS Code, Unity Hub, Docker logs, Chrome/Edge/Brave/Firefox caches, Discord, Slack, Spotify, Postman - and shows the size, a plain-English description and a safety tag for each one.
+  Browser cleaning touches only cache folders; saved passwords, cookies, history and profiles are never modified. Files in use are skipped automatically. Runs fully offline with no telemetry, no accounts and no background services.
+  Includes custom folders, CSV export, settings persistence, a cleanup history log and a headless AutoClean mode for Task Scheduler.
+Moniker: cachecleaner
+Tags:
+  - cleanup
+  - disk
+  - cache
+  - temp
+  - storage
+  - utility
+  - system
+ReleaseNotesUrl: https://github.com/ethxmnhz/cache-cleaner/releases/tag/v1.0.0
+ManifestType: defaultLocale
+ManifestVersion: 1.10.0

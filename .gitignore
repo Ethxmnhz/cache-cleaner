@@ -1,0 +1,7 @@
+# Build artifacts (keep the built exe/zip out of git; attach them to GitHub releases instead)
+release/
+!release/.gitkeep
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.10.0.schema.json
+PackageIdentifier: MinhazShaikh.CacheCleaner
+PackageVersion: 1.0.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+  - RelativeFilePath: CacheCleaner.exe
+    PortableCommandAlias: cachecleaner
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/ethxmnhz/cache-cleaner/releases/download/v1.0.0/CacheCleaner-1.0.0-win-x64.zip
+    InstallerSha256: F99E37C8DE784801A687460E8979A1F6B2C5F619043EE0AC22C46EBAD1E175FA
+ManifestType: installer
+ManifestVersion: 1.10.0
